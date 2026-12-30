@@ -1773,11 +1773,84 @@
 ================================================================================
                          📱 發送到 Telegram 的獎品 📱
 ================================================================================
-發送日期: 2026-12-31
-符合關鍵字的獎品數量: 0
+發送日期: 所有日期
+符合關鍵字的獎品數量: 15
 ================================================================================
 
-  ℹ️  未找到符合關鍵字的獎品
+  [1] Profile 42
+      標題: 純喫茶650ml
+      時間: 2026-12-03 11:01:11
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=31c838b5-f3e1-4e5c-9324-5360a3a157af
+
+  [2] Profile 40
+      標題: 摩斯漢堡早餐套餐三選一
+      時間: 2026-12-03 11:01:13
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=fabf5ca1-fc6d-4c9d-b0af-62b12ceb9ba7
+
+  [3] Profile 39
+      標題: 純喫茶650ml
+      時間: 2026-12-06 11:01:16
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=65696cac-597d-48ed-a3e2-138e5726dd1d
+
+  [4] Profile  8
+      標題: 純喫茶650ml
+      時間: 2026-12-14 11:01:06
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=6829638d-3d9f-4ee2-a6a9-d2222d6aa9e2
+
+  [5] Profile 22
+      標題: 摩斯漢堡早餐套餐三選一
+      時間: 2026-12-16 11:01:06
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=9246f9f4-7787-4557-9425-22de0c38dcc0
+
+  [6] Profile 47
+      標題: 純喫茶650ml
+      時間: 2026-12-17 13:01:07
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=2ab7c2be-c01b-4269-9776-4f0e7c45dfcf
+
+  [7] Profile 62
+      標題: 摩斯漢堡早餐套餐三選一
+      時間: 2026-12-18 13:01:03
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=9923d431-f1be-4a2c-a10b-0716769f9a46
+
+  [8] Profile 59
+      標題: 純喫茶650ml
+      時間: 2026-12-19 13:01:05
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=39f2beca-88a1-4fd6-81f8-259acc384845
+
+  [9] Profile 42
+      標題: 純喫茶650ml
+      時間: 2026-12-20 11:01:08
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=1f94979c-26cd-4cf7-b74d-dab1ca2ab35c
+
+  [10] Profile 74
+      標題: 摩斯漢堡早餐套餐三選一
+      時間: 2026-12-20 11:01:27
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=22917e2f-2aba-46df-8be7-cc71031af522
+
+  [11] Profile 11
+      標題: 純喫茶650ml
+      時間: 2026-12-24 11:01:13
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=afcdb00d-53e8-4494-ab30-bb2f63db656c
+
+  [12] Profile 55
+      標題: 摩斯漢堡早餐套餐三選一
+      時間: 2026-12-25 11:01:19
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=92425791-9601-49c7-884a-dd9833445683
+
+  [13] Profile 45
+      標題: 純喫茶650ml
+      時間: 2026-12-27 11:01:10
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=8f8290bb-a65c-4687-a67b-dd618fc97430
+
+  [14] Profile 59
+      標題: 摩斯漢堡早餐套餐三選一
+      時間: 2026-12-27 13:01:03
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=2001a35c-ab90-4b07-aa67-b461b2dbcd19
+
+  [15] Profile  8
+      標題: 純喫茶650ml
+      時間: 2026-12-27 13:01:05
+      連結: https://txp.rs/viewvoucher.aspx?voucherguid=6d9d29cf-f5e5-4995-a77a-47c712f1c01e
 ================================================================================
 ================================================================================
 --- 批次流程結束 ---
